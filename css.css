@@ -1,0 +1,30 @@
+
+header {
+background-color: Orange;
+text-align: center;
+padding: 5 px;
+}
+
+nav ul li {
+padding: 0px;
+display: inline;
+margin: 15px;
+font-size: 20px;
+text-align: center;
+Color: white;
+}
+
+
+table thead {
+    background-color: Orange;
+    color: Black;
+}
+
+
+footer {
+    background-color: Grey;
+    color:Black;
+    padding: 10px;
+    text-align: center;
+}
+
